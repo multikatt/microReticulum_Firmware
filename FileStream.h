@@ -1,9 +1,12 @@
 #pragma once
 
+#if MCU_VARIANT == MCU_ESP32
+#include <SPIFFS.h>
+#endif
+
 #ifdef HAS_RNS
 
 #include "FileSystem.h"
-#include "FileSystemType.h"
 
 	class FileStream : public RNS::FileStreamImpl {
 
