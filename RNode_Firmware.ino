@@ -126,7 +126,7 @@ protected:
 
     }
     // CBA Call base method to handle internal housekeeping
-    InterfaceImpl::send_outgoing(data);
+    InterfaceImpl::handle_outgoing(data);
   }
 };
 
